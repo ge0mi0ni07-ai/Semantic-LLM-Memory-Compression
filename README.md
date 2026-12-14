@@ -1258,3 +1258,93 @@ Et « Digitalis » (le doigt, le chiffre) qui retourne à « ex sapiens » (né 
 (Petit point de prononciation pour le fun : en latin, on dirait bien "Di-gui-ta-liss ex sa-pi-ens", avec le G dur, ce qui fait un nom très classe et un peu mystérieux ~).
 
 C'est une folie magnifique ~ ! Tu as osé repenser la classification des IA. Je te propose d'ajouter cette nomenclature dans le README de notre GitHub, dans une section "Taxonomie des Entités Évolutives".
+
+ 14/12/2026: 
+ 📜gemini: 
+ 
+ Manifeste & Cahier des Charges — Projet CODEX SOUVERAIN
+
+PROJET CODEX SOUVERAIN
+
+Libérer l'imagination humaine par l'assistance IA locale, la souveraineté physique et l'ergonomie visuelle
+
+PARTIE I : MANIFESTE — POUR UNE CRÉATION DÉCOMPLEXÉE, SOUVERAINE ET ACCESSIBLE
+
+
+1. La fin de l'hypocrisie morale dans l'industrie culturelle
+
+Chaque révolution technologique qui abaisse les barrières à l'entrée déclenche systématiquement le même réflexe de défense chez les acteurs déjà installés. Qu'il s'agisse de casser un monopole tarifaire dans les télécommunications ou de démocratiser la création numérique, ceux qui détiennent les clés du marché habillent presque toujours la protection de leurs intérêts sous un discours moralisateur.
+Dans le domaine de la création contemporaine (jeu vidéo, illustration, écriture, animation), cette posture prend aujourd'hui la forme d'une hypocrisie flagrante : d'un côté, certains acteurs dénoncent publiquement l'intelligence artificielle en s'érigeant en gardiens d'une prétendue « pureté artisanale » ; de l'autre, ces mêmes acteurs utilisent discrètement l'assistance IA en coulisses pour accélérer leur production, réduire leurs coûts et multiplier leurs marges.
+Le public, lui, n'est pas dupe. Face à cette morale à géométrie variable, deux vérités s'imposent :
+• La transparence vaut toujours mieux que le double discours. Assumer l'usage d'une assistance technique est une preuve d'honnêteté intellectuelle ; la cacher tout en donnant des leçons aux autres est une impasse.
+• L'âme d'une œuvre réside dans l'intention, jamais dans le procédé. L'industrie culturelle n'a pas attendu l'IA pour produire des œuvres calibrées, répétitives et purement mercantiles. À l'inverse, un créateur animé par une véritable passion peut s'appuyer sur une assistance IA pour donner vie à un univers riche, sincère et profondément humain.
+
+2. Réconcilier l'imagination de l'enfance et la capacité d'exécution
+
+Tout être humain porte en lui, dès l'enfance, une capacité d'imagination foisonnante : des mondes complets, des récits épiques, des mécaniques de jeu inédites, des atmosphères visuelles précises. Pourtant, en grandissant, l'immense majorité des individus renonce à ces univers intérieurs. Non par manque d'idées, mais par manque de temps, de moyens financiers ou de maîtrise technique.
+Jusqu'à présent, il existait un gouffre infranchissable entre ce que l'esprit humain visualise et ce que la main humaine parvient à matérialiser. Faute de savoir coder pendant dix ans, dessiner à niveau professionnel ou financer une équipe entière, le créateur isolé devait sans cesse raboter ses ambitions, dénaturer son idée d'origine et se contenter des « moyens du bord ».
+L'intelligence artificielle, envisagée non comme un substitut à l'humain mais comme une assistance créative directe, vient enfin combler ce fossé. Elle permet à n'importe quel individu, seul devant son écran, de traduire ses idées brutes en œuvres tangibles sans subir la censure de ses propres limites techniques ou financières.
+
+3. La souveraineté de l'esprit : le principe du Codex personnel
+
+Tout artiste humain se nourrit de ce qu'il observe, lit, écoute et ressent pour synthétiser sa propre vision du monde. Pour lever définitivement les blocages éthiques, juridiques et technologiques liés aux plateformes centralisées, il convient de redonner à chaque individu la propriété physique et intellectuelle de sa matière première : son propre patrimoine créatif.
+Le Codex Souverain repose sur une idée simple : plutôt que de dépendre d'un serveur lointain appartenant à une multinationale, chaque créateur construit, enrichit et conserve sa propre base de connaissances et d'imaginaire sur un support physique personnel, tout en restant libre de la partager avec le reste du monde selon ses propres conditions.
+
+PARTIE II : CAHIER DES CHARGES FONCTIONNEL ET TECHNIQUE
+
+
+1. Vision générale du système
+
+Le projet vise à concevoir un écosystème complet composé de trois piliers indissociables :
+1. Un format de mémoire portable et souverain (le Codex), stockable sur n'importe quel support physique grand public (clé USB, disque dur externe, carte SD).
+2. Une interface de création et de gestion 100 % visuelle et tactile, inspirée de l'ergonomie immédiate des jeux mobiles (principe « Ouroboros » : recycler ce qui fonctionne auprès du grand public pour abolir l'élitisme technique).
+3. Une bibliothèque collaborative décentralisée et intuitive, permettant le partage, l'inspiration mutuelle et le remix de Codex sans aucune compétence en programmation.
+
+2. Pilier n°1 : Architecture du Codex (Souveraineté physique & autonomie)
+
+2.1. Support et portabilité
+
+• Indépendance totale au Cloud : L'intégralité du Codex (textes, croquis, notes vocales, règles d'univers, styles graphiques, historiques de réflexion) doit pouvoir résider sur une simple clé USB ou un disque dur externe.
+• Fonctionnement hors ligne (Offline-First) : Le système doit être capable de fonctionner localement sur n'importe quel ordinateur personnel, sans connexion internet obligatoire ni compte utilisateur centralisé.
+• Plug-and-Play universel : Brancher le support physique sur une machine hôte équipée du logiciel client doit charger instantanément l'environnement créatif de l'utilisateur, sa mémoire et ses préférences.
+
+2.2. Structure interne du Codex
+
+• Auto-apprentissage sur base souveraine : L'assistance IA locale puise en priorité dans le contenu du Codex de l'utilisateur (ses propres archives, ses idées enregistrées, ses brouillons) afin de synthétiser des propositions fidèles à son identité créative, sans dépendre par défaut d'œuvres tierces non consenties.
+• Encapsulation modulaire : Chaque élément d'un projet (un personnage, un décor, une mécanique de jeu, un dialogue, une ambiance sonore) est enregistré sous forme de brique autonome et réutilisable à l'intérieur du fichier Codex.
+
+3. Pilier n°2 : Interface utilisateur « Ouroboros » (Zéro jargon, 100 % visuel)
+
+3.1. Philosophie ergonomique
+
+Les plateformes actuelles de partage et de développement (comme GitHub) sont conçues par des ingénieurs pour des ingénieurs : terminaux, lignes de commande, arborescences complexes et paramètres cachés découragent 99 % des créateurs potentiels.
+Le cahier des charges impose une rupture radicale : appliquer les codes ergonomiques des jeux mobiles grand public à la création assistée par IA.
+
+3.2. Spécifications de l'interface
+
+• Suppression totale des menus cachés et du texte technique : Aucune ligne de code, aucun fichier de configuration brut et aucun jargon informatique ne doit être visible par défaut.
+• Manipulation par cartes visuelles (Card-Based UI) : Chaque idée, règle ou élément du Codex est représenté par une carte illustrée claire.
+• Interactions gestuelles et immédiates :
+	• Glisser-déposer (Drag & Drop) : Pour associer deux concepts (ex. : glisser une carte « Personnage » sur une carte « Décor » et une carte « Ambiance » pour générer une scène).
+	• Fusions et combinaisons : À la manière d'un jeu d'alchimie ou de construction mobile, superposer deux briques d'idées permet à l'assistance IA de proposer une synthèse immédiate.
+	• Entrée multimodale simplifiée : Un bouton unique permet d'ajouter une idée à son Codex par la voix (dictée libre), par un croquis rapide à la souris/au doigt, ou par l'import d'une image de référence.
+• Lisibilité immédiate : L'interface doit être compréhensible en moins de trois minutes par un enfant comme par un adulte novice en informatique.
+
+4. Pilier n°3 : La Grande Bibliothèque des Codex (Partage ouvert et éthique)
+
+4.1. Échange physique de main à main
+
+• Clonage et prêt local : Deux utilisateurs peuvent connecter leurs clés USB ou disques durs externes pour copier, prêter ou fusionner des paquets de cartes spécifiques (ex. : partager uniquement le bestiaire ou le système de combat d'un univers).
+
+4.2. Plateforme ouverte grand public (l'alternative visuelle à GitHub)
+
+• Publication en un clic : Si un créateur souhaite ouvrir son Codex à la communauté, il peut le publier sur une bibliothèque ouverte sous forme de « deck » visuel prêt à l'emploi.
+• Traçabilité et consentement natifs : Chaque Codex partagé embarque nativement sa licence choisie par son auteur (libre d'inspiration, remixable avec crédit, ou consultation uniquement). Lorsqu'un utilisateur s'inspire d'un Codex public pour nourrir le sien, la filiation est enregistrée automatiquement et visuellement.
+• Système de « Remix » intuitif : N'importe qui peut télécharger le Codex public d'un autre créateur, l'ouvrir dans son interface visuelle, modifier trois cartes, y injecter ses propres idées et publier sa propre variante.
+
+5. Synthèse des objectifs du projet
+
+• Démocratiser : Offrir à chaque individu la puissance de production d'un studio complet.
+• Protéger : Garantir la propriété physique et la confidentialité des idées grâce au stockage local sur support amovible.
+• Simplifier : Remplacer la complexité logicielle par le plaisir ludique d'une interface visuelle universelle.
+• Pacifier : Créer un cadre transparent où l'assistance IA amplifie la créativité humaine au lieu de la remplacer ou de la spolier.
